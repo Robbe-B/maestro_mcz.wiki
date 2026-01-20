@@ -16,6 +16,7 @@
 9. Click "Integrations"
 10. Click "+ Add Integration"
 11. Search for "Maestro MCZ (cloud)"
+<img src="https://github.com/Robbe-B/maestro_mcz/blob/main/docs/add_integration.png" height="118">
 
 ### Manual
 
@@ -29,3 +30,4 @@
 8. Click "Integrations"
 9. Click "+ Add Integration"
 10. Search for "Maestro MCZ (cloud)"
+<img src="https://github.com/Robbe-B/maestro_mcz/blob/main/docs/add_integration.png" height="118">
