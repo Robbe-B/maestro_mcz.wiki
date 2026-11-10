@@ -1,10 +1,8 @@
-# MCZ Maestro Cloud Integration
-<img src="https://github.com/Robbe-B/maestro_mcz/blob/main/docs/app_icon.png" width="128" height="128">
-<img src="https://github.com/Robbe-B/maestro_mcz/blob/main/docs/old_app_icon.png" width="128" height="128">
+# Documentation has moved
 
-This integration aims to use the same API as the app to enable control via Home Assistant.
+The maintained Maestro MCZ guides now live with the source code:
 
-> [!TIP]
-> Keep the integration up-to-date.
+[Open the documentation](https://github.com/Robbe-B/maestro_mcz/blob/main/docs/README.md).
 
-[![Buy Me A Coffee](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://buymeacoffee.com/rbprojects)
+For setup, go directly to the
+[installation guide](https://github.com/Robbe-B/maestro_mcz/blob/main/docs/installation.md).
